@@ -1,0 +1,14 @@
+# Raw dataset is downloaded on demand (127 MB) - never commit it.
+data/*.txt
+data/*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Keep the trained model artifact (models/energy_model.joblib) committed
+# so the API works out of the box.

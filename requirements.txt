@@ -1,0 +1,9 @@
+# Pinned to versions verified end-to-end. Loosen with >= if you prefer.
+scikit-learn==1.9.0
+pandas==3.0.3
+numpy==2.5.1
+joblib==1.5.3
+requests==2.34.2
+fastapi==0.139.0
+uvicorn[standard]==0.50.2
+pydantic==2.13.4
